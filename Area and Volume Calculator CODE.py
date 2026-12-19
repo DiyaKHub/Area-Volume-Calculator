@@ -122,7 +122,7 @@ def using():
         print ("Result: " + result)
 
     def sphere (r):
-        result = 1.333 * 3.14 * r * r
+        result = 1.333 * 3.14 * r * r * r
         result = str (result)
         print ("Result: " + result)
 
