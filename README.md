@@ -25,3 +25,5 @@ This project is an interactive geometry calculator developed in Python. It allow
 
 - Python 3
 - Python Standard Library (time)
+
+Created in January 2024
